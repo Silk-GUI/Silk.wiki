@@ -1,13 +1,13 @@
 ## 0.2
 
 Window Manager
-- Active Window
+- Active Window - completed
 - Close Window
-- style open programs in taskbar
+- style open programs in taskbar - completed
 - clock
 
 Silk
-- Default Programs
+- Default Programs - completed
 
 File Explorer
 - styling
@@ -24,7 +24,7 @@ Text Editor
 
 ## Completed
 
-### Version 0.1 To Do List
+### 0.1
 
 
 **Methods**  - Completed
