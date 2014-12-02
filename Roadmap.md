@@ -2,22 +2,22 @@
 
 Window Manager
 - Active Window - completed
-- Close Window
+- Close Window - completed
 - style open programs in taskbar - completed
-- clock
+- clock - completed
 
 Silk
 - Default Programs - completed
 
 File Explorer
-- styling
+- styling - completed
 
 Text Editor
 - Warn before opening file if one is open that is edited
 
 ## 0.3
 
-- CLI
+- CLI - completed
 - Text Editor create files
 - file picker to save files
 - File Explorer create folders
