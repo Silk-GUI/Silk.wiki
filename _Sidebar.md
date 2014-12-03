@@ -9,3 +9,4 @@ Building Apps
 - [window.json](https://github.com/zodern/Silk/wiki/window.json)
 
 Using Silk
+- [CLI](https://github.com/zodern/Silk#use)
