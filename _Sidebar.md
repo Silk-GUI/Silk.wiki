@@ -6,6 +6,6 @@ Contributing to Silk
 
 Building Apps
 - [Getting Started](https://github.com/zodern/Silk/wiki/Basics-Of-Making-an-App)
-- [window.json](https://github.com/zodern/Silk/wiki/)
+- [window.json](https://github.com/zodern/Silk/wiki/window.json)
 
 Using Silk
