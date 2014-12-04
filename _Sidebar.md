@@ -10,3 +10,4 @@ Building Apps
 
 Using Silk
 - [CLI](https://github.com/zodern/Silk#use)
+- [Apps](https://github.com/zodern/Silk/wiki/Apps)
