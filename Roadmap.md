@@ -1,3 +1,26 @@
+
+## 0.3
+
+- CLI - completed
+- Text Editor create files
+- File picker to save files
+- File Explorer create folders
+- Multiple windows for one app -completed
+- App manager -completed
+
+
+## Todo
+An incomplete list of what needs to be done
+
+Features
+- tests
+- task manager
+
+Bugs
+- Crashes when app has error
+- Crashes when app doesn't have server files
+
+## Completed
 ## 0.2
 
 Window Manager
@@ -15,14 +38,6 @@ File Explorer
 Text Editor
 - Warn before opening file if one is open that is edited
 
-## 0.3
-
-- CLI - completed
-- Text Editor create files
-- file picker to save files
-- File Explorer create folders
-
-## Completed
 
 ### 0.1
 
