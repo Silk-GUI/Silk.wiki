@@ -1,24 +1,65 @@
 
 ## 0.3
 
-- CLI - completed
-- Text Editor create files
-- File picker to save files
-- File Explorer create folders
-- Multiple windows for one app -completed
-- App manager -completed
+- [x] Terminal
+- [ ] Text Editor create files
+- [ ] File picker to save files
+- [ ] File Explorer create folders
+- [x] Multiple windows for one app
+- [x] App manager 
+- [x] App menu
 
+## 0.4
+
+- [ ] Improve UI
+    - [ ] Make colors lighter so dark icons display better
+    - [ ] Change light icons to darker colors
+    - [ ] Have app menu appear over the desktop instead of beneath taskbar
+    - [ ] App menu shows open windows
+    - [ ] Search apps and titles of open windows in app menu
+- [ ] Fix Bugs
+- [ ] Start writing testes
+- [ ] File Manager
+    - [ ] Create new files
+    - [ ] Rename files and folders
+    - [ ] Favorite folders
+- [ ] Core
+    - [ ] Detect added or removed apps
+    - [ ] API for apps to restart an app (ex. task manager can restart the text editor)
+- [ ] Terminal
+    - [ ] On open creates window and maximizes
+    - [ ] Uses bin-nsh instead of bash
 
 ## Todo
 An incomplete list of what needs to be done
 
 Features
-- tests
-- task manager
+- [ ] tests
+- [ ] task manager 
+
+Window Manager
+- [ ] maximize/restore windows
+- [ ] drag windows
+- [ ] resize windows
+
+
+API
+- [ ] change window title
+
+Window.json
+- [ ] disable running in remote
+- [ ] fix urls when remote.  localhost:3000/fileExplorer/index.html -> remote.address.com/fileExplorer/index.html
+
+
+     "remote": {
+         "enabled": true,
+         "fix-url": true
+      }
+
 
 Bugs
-- Crashes when app has error
-- Crashes when app doesn't have server files
+- [ ] Crashes when app has error
+- [ ] Crashes when app doesn't have server files
 
 ## Completed
 ## 0.2
