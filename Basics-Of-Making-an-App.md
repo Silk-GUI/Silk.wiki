@@ -21,7 +21,7 @@ Apps require a `window.json` file.  The minimum is:
         "icon" : "url to icon"
     }
 
-[Learn more about the window.json >]()
+[Learn more about the window.json >](https://github.com/zodern/Silk/wiki/Window .json)
 
 `index.js` is the main javascript file for the server.  
 
