@@ -2,9 +2,7 @@
 ## 0.3
 
 - [x] Terminal
-- [ ] Text Editor create files
-- [ ] File picker to save files
-- [ ] File Explorer create folders
+- [x] File Explorer create folders
 - [x] Multiple windows for one app
 - [x] App manager 
 - [x] App menu
@@ -12,9 +10,9 @@
 ## 0.4
 
 - [ ] Improve UI
-    - [ ] Make colors lighter so dark icons display better
+    - [x] Make colors lighter so dark icons display better
     - [ ] Change light icons to darker colors
-    - [ ] Have app menu appear over the desktop instead of beneath taskbar
+    - [x] Have app menu appear over the desktop instead of beneath taskbar
     - [ ] App menu shows open windows
     - [ ] Search apps and titles of open windows in app menu
 - [ ] Fix Bugs
@@ -45,6 +43,9 @@ Window Manager
 
 API
 - [ ] change window title
+- [ ] File picker
+    - [ ] Save As
+    - [ ] Open
 
 Window.json
 - [ ] disable running in remote
