@@ -1,32 +1,37 @@
-
-## 0.3
-
-- [x] Terminal
-- [x] File Explorer create folders
-- [x] Multiple windows for one app
-- [x] App manager 
-- [x] App menu
-
 ## 0.4
 
 - [ ] Improve UI
+    - [ ] Make window manager object based.
     - [x] Make colors lighter so dark icons display better
     - [ ] Change light icons to darker colors
     - [x] Have app menu appear over the desktop instead of beneath taskbar
     - [ ] App menu shows open windows
     - [ ] Search apps and titles of open windows in app menu
 - [ ] Fix Bugs
+    - [x] Crashes when app has error
+    - [ ] Crashes when app doesn't have server files
+- [ ] Remote
+    - [x] Apps can list ports they use in app.json
+    - [x] Remote starts all ports
+    - [ ] Server API to access remote methods
 - [ ] Start writing testes
+    - [ ] JS Hint
 - [ ] File Manager
     - [ ] Create new files
     - [ ] Rename files and folders
     - [ ] Favorite folders
-- [ ] Core
+- [ ] Core 
     - [ ] Detect added or removed apps
     - [ ] API for apps to restart an app (ex. task manager can restart the text editor)
+    - [ ] API can add listeners on Silk objects and are run when the object changes
 - [ ] Terminal
     - [ ] On open creates window and maximizes
     - [ ] Uses bin-nsh instead of bash
+- [ ] Tunnel Client
+    - [ ] Start/stop remote
+    - [ ] Show url
+    - [ ] Load remote for another instance of Silk in iframe.
+    - [ ] Explain how to use Silk-Server.
 
 ## Todo
 An incomplete list of what needs to be done
@@ -49,20 +54,22 @@ API
 
 Window.json
 - [ ] disable running in remote
-- [ ] fix urls when remote.  localhost:3000/fileExplorer/index.html -> remote.address.com/fileExplorer/index.html
-
 
      "remote": {
          "enabled": true,
          "fix-url": true
       }
 
-
-Bugs
-- [ ] Crashes when app has error
-- [ ] Crashes when app doesn't have server files
-
 ## Completed
+
+## 0.3
+
+- [x] Terminal
+- [x] File Explorer create folders
+- [x] Multiple windows for one app
+- [x] App manager 
+- [x] App menu
+- [x] fix urls when remote.  localhost:3000/fileExplorer/index.html -> remote.address.com/fileExplorer/index.html
 ## 0.2
 
 Window Manager
