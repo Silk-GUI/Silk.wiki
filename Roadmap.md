@@ -4,24 +4,24 @@
     - [ ] Load window manager as an app on server.  
     - [ ] Create app.json and add bower dependencies to it
     - [ ] Use server api to get list of apps and methods to send to client
-    - [ ] Make window manager object based.
+    - [x] Make window manager object based.
     - [x] Make colors lighter so dark icons display better
-    - [ ] Change light icons to darker colors
+    - [x] Change light icons to darker colors
     - [x] Have app menu appear over the desktop instead of beneath taskbar
     - [ ] App menu shows open windows
     - [ ] Search apps and titles of open windows in app menu
     - [ ] Pass file to open to app after it loads instead of using url
-    - [ ] Send to client remote urls
+    - [ ] Send to client the remote urls
     - [ ] when remote, use port's remote url for apps on a different port
-- [ ] Fix Bugs
+- [x] Fix Bugs
     - [x] Crashes when app has error
-    - [ ] Crashes when app doesn't have server files
+    - [x] Crashes when app doesn't have server files
 - [ ] Remote
     - [x] Apps can list ports they use in app.json
     - [x] Remote starts all ports
-    - [ ] Server API to access remote methods
-- [ ] Start writing testes
-    - [ ] JS Hint
+    - [ ] Server API to control remove
+- [x] Start writing testes
+    - [x] JS Hint
 - [ ] File Manager
     - [ ] Create new files
     - [ ] Rename files and folders
@@ -41,6 +41,8 @@
 - [ ] Services
     - [ ] Add services folder and move app-defaults to it.
     - [ ] Compile folder in app_loader
+- [ ] App Manager
+    - [ ] Make icon darker shade of purple
 ## Todo
 An incomplete list of what needs to be done
 
