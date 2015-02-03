@@ -28,8 +28,8 @@
     - [ ] Favorite folders
 - [ ] Core 
     - [ ] Detect added or removed apps
-    - [ ] API for apps to restart an app (ex. task manager can restart the text editor)
-    - [ ] API can add listeners on Silk objects and are run when the object changes
+    - [x] API for apps to restart an app (ex. task manager can restart the text editor)
+    - [x] API can add listeners on Silk objects and are run when the object changes
 - [ ] Terminal
     - [ ] On open creates window and maximizes
     - [ ] Uses bin-nsh instead of bash
@@ -66,8 +66,7 @@ Window.json
 - [ ] disable running in remote
 
      "remote": {
-         "enabled": true,
-         "fix-url": true
+         "enabled": true
       }
 
 ## Completed
