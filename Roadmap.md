@@ -22,10 +22,6 @@
     - [ ] Server API to control remove
 - [x] Start writing testes
     - [x] JS Hint
-- [ ] File Manager
-    - [ ] Create new files
-    - [ ] Rename files and folders
-    - [ ] Favorite folders
 - [ ] Core 
     - [ ] Detect added or removed apps
     - [x] API for apps to restart an app (ex. task manager can restart the text editor)
@@ -36,13 +32,11 @@
 - [ ] Tunnel Client
     - [ ] Start/stop remote
     - [ ] Show url
-    - [ ] Load remote for another instance of Silk in iframe.
-    - [ ] Explain how to use Silk-Server.
-- [ ] Services
-    - [ ] Add services folder and move app-defaults to it.
-    - [ ] Compile folder in app_loader
-- [ ] App Manager
-    - [ ] Make icon darker shade of purple
+    - [ ] Explain how to use Silk-Server
+
+- [x] App Manager
+    - [x] Make icon darker shade of purple
+
 ## Todo
 An incomplete list of what needs to be done
 
@@ -55,6 +49,9 @@ Window Manager
 - [ ] drag windows
 - [ ] resize windows
 
+Services
+    - [ ] Add services folder and move app-defaults to it.
+    - [ ] Compile folder in app_loader
 
 API
 - [ ] change window title
@@ -62,11 +59,16 @@ API
     - [ ] Save As
     - [ ] Open
 
+- [ ] File Manager
+    - [ ] Create new files
+    - [ ] Rename files and folders
+    - [ ] Favorite folders
+
 Window.json
 - [ ] disable running in remote
 
      "remote": {
-         "enabled": true
+         "enabled": false
       }
 
 ## Completed
