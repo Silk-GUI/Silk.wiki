@@ -40,7 +40,7 @@ Features
 - [ ] task manager 
 
 App Loader
-    - [ ] Detect added or removed apps
+- [ ] Detect added or removed apps
 
 Window Manager
 - [ ] maximize/restore windows
@@ -48,8 +48,8 @@ Window Manager
 - [ ] resize windows
 
 Services
-    - [ ] Add services folder and move app-defaults to it.
-    - [ ] Compile folder in app_loader
+- [ ] Add services folder and move app-defaults to it.
+- [ ] Compile folder in app_loader
 
 API
 - [ ] change window title
