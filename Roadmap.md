@@ -16,23 +16,18 @@
 - [x] Fix Bugs
     - [x] Crashes when app has error
     - [x] Crashes when app doesn't have server files
-- [ ] Remote
+- [x] Remote
     - [x] Apps can list ports they use in app.json
     - [x] Remote starts all ports
-    - [ ] Server API to control remove
+    - [x] Server API to control remove
 - [x] Start writing testes
     - [x] JS Hint
-- [ ] Core 
-    - [ ] Detect added or removed apps
+- [x] Core 
     - [x] API for apps to restart an app (ex. task manager can restart the text editor)
     - [x] API can add listeners on Silk objects and are run when the object changes
 - [ ] Terminal
     - [ ] On open creates window and maximizes
     - [ ] Uses bin-nsh instead of bash
-- [ ] Tunnel Client
-    - [ ] Start/stop remote
-    - [ ] Show url
-    - [ ] Explain how to use Silk-Server
 
 - [x] App Manager
     - [x] Make icon darker shade of purple
@@ -43,6 +38,9 @@ An incomplete list of what needs to be done
 Features
 - [ ] tests
 - [ ] task manager 
+
+App Loader
+    - [ ] Detect added or removed apps
 
 Window Manager
 - [ ] maximize/restore windows
@@ -63,6 +61,11 @@ API
     - [ ] Create new files
     - [ ] Rename files and folders
     - [ ] Favorite folders
+
+- [ ] Tunnel Client
+    - [ ] Start/stop remote
+    - [ ] Show url
+    - [ ] Explain how to use Silk-Server
 
 Window.json
 - [ ] disable running in remote
