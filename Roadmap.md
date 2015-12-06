@@ -1,9 +1,9 @@
 ## 0.4
 
 - [ ] Window Manager
-    - [ ] Load window manager as an app on server.  
+    - [x] Load window manager as an app on server.  
     - [ ] Create app.json and add bower dependencies to it
-    - [ ] Use server api to get list of apps and methods to send to client
+    - [x] Use server api to get list of apps and methods to send to client
     - [x] Make window manager object based.
     - [x] Make colors lighter so dark icons display better
     - [x] Change light icons to darker colors
